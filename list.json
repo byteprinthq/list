@@ -383,6 +383,28 @@
   {
    "author": "Zrzur",
    "date": "2026-12-24",
+   "description": "Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it.",
+   "file": "https://github.com/byteprinthq/pages/releases/download/v1.0.0/pages-1.0.0.byp",
+   "id": "pages",
+   "keywords": [
+    "imprint",
+    "privacy",
+    "terms",
+    "rules",
+    "help pages"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Pages",
+   "notes": "- First version: imprint, privacy, terms, rules, help and own pages with an editor and preview, texts in seven languages, drafts and versions,\n  pages at their own address, links in the foot line, menu and sign-in pages, agreement with a record and export.\n- Safe for two editors at once, and no deadlock on panels that require a second factor",
+   "panel": "^2.0",
+   "sha256": "e6f7e714329d82f1f212276dc8fe2fcdcf5aaec81f0c63c4608b8fae1487d12c",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/pages/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/pages"
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-24",
    "description": "Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before.",
    "file": "https://github.com/byteprinthq/plans/releases/download/v1.0.0/plans-1.0.0.byp",
    "id": "plans",
