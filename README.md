@@ -1,10 +1,12 @@
 # The list
 
+Every extension of [Byteprint](https://github.com/byteprinthq), made by [Zrzur](https://zrzur.com).
+
 `byp` reads the list to install an extension by its name:
 
     byp install saves
 
-> **Empty until the first release.** `list.json` is made from the released packages with `byp make-list`, never written by hand.
+`list.json` is made from the released packages with `byp make-list`, never written by hand.
 
 An extension or a version that turns out to be broken is marked here as withdrawn, with the reason. `byp` then says so.
 
