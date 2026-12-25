@@ -217,7 +217,7 @@
    "author": "Zrzur",
    "date": "2026-12-25",
    "description": "Administrators work on many servers at once: move, resize, start, stop, suspend, with a plan first and a way back.",
-   "file": "https://github.com/byteprinthq/fleet/releases/download/v1.0.1/fleet-1.0.1.byp",
+   "file": "https://github.com/byteprinthq/fleet/releases/download/v1.1.0/fleet-1.1.0.byp",
    "id": "fleet",
    "keywords": [
     "bulk",
@@ -227,10 +227,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Fleet",
-   "notes": "- Every page of the panel starts faster: the addresses of Fleet are only read when somebody asks for them",
+   "notes": "- End dates: any server can get one, with letters to its owner before, days of grace and then suspension. A later date renews it. Deletion only where it is chosen for that one server and its name typed. Servers sold by Shop are left to Shop\n- People of a server with an end date see above the console how long is left\n- Nobody is suspended without the letter: when the panel stood still, or the server got a new owner, the letter goes out first and the days begin then. When the letter about a deletion cannot be sent, nothing is deleted\n- What a person suspends or lifts by hand stays theirs\n- One console command to many servers, with a plan first and a result for each\n- Many servers can be deleted, after the plan, by typing their number",
    "panel": "^2.0",
-   "sha256": "1ad04aef233c5df808c32a61ac06d7d2dc1dc097573ad998a6041deaa122a85c",
-   "version": "1.0.1",
+   "sha256": "a11e1919096a64b7cbf9b74da0155db8a3ad77a786c6d25ee2c22ebb262c828b",
+   "version": "1.1.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/fleet/main/art/icon.png",
    "source": "https://github.com/byteprinthq/fleet"
   },
