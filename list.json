@@ -191,6 +191,27 @@
   {
    "author": "Zrzur",
    "date": "2026-12-25",
+   "description": "Administrators work on many servers at once: move, resize, start, stop, suspend, with a plan first and a way back.",
+   "file": "https://github.com/byteprinthq/fleet/releases/download/v1.0.0/fleet-1.0.0.byp",
+   "id": "fleet",
+   "keywords": [
+    "bulk",
+    "transfer",
+    "nodes",
+    "labels"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Fleet",
+   "notes": "- First version: a list of all servers with filters, labels and saved views, work on many servers with a plan first, moves between nodes, history, and the way back for limits and owners\n- A move that the panel hears nothing about for an hour is marked and no longer holds up the rest of the plan\n- A plan warns when an earlier move to the chosen node broke off and may have left files there\n- The name field of a new label no longer shares its id with the label filter\n- The pages say what is wrong and offer to try again when an answer is late, refused, broken or not the panel's, and when one of their files does not arrive\n- Telling the owners makes one note for the whole plan, also above 500 servers, and takes it back when the work is called off before it begins\n- Only root administrators see Fleet in the menu\n- On a phone, a long word no longer sticks out of its button in the bar for the chosen servers",
+   "panel": "^2.0",
+   "sha256": "2185acaae23fe8f955546f4a2c3baf0f44583fc2dd132bc9de11b47a45826d42",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/fleet/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/fleet"
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-25",
    "description": "Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press.",
    "file": "https://github.com/byteprinthq/helper/releases/download/v1.0.0/helper-1.0.0.byp",
    "id": "helper",
