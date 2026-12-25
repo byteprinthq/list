@@ -456,6 +456,28 @@
   {
    "author": "Zrzur",
    "date": "2026-12-25",
+   "description": "A calendar of everything that runs by itself on your servers, schedules in plain words, and planned maintenance from the warning to the check.",
+   "file": "https://github.com/byteprinthq/planner/releases/download/v1.0.0/planner-1.0.0.byp",
+   "id": "planner",
+   "keywords": [
+    "calendar",
+    "schedules",
+    "cron",
+    "maintenance",
+    "ics"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Planner",
+   "notes": "- First version: a calendar of everything that runs by itself, schedules in plain words, what ran, planned work for one server, many or a whole machine, full\n  hours and spreading them, calendar addresses, and a way for other extensions to put their own times into the calendar.",
+   "panel": "^2.0",
+   "sha256": "947bc7395af9d1e15136310bfb74aa4e52ff7307bbb2270e59d500d7e0bc5564",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/planner/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/planner"
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-25",
    "description": "Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before.",
    "file": "https://github.com/byteprinthq/plans/releases/download/v2.0.0/plans-2.0.0.byp",
    "id": "plans",
