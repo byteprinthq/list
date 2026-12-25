@@ -2,7 +2,7 @@
  "extensions": [
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Hear at once when something happens to your server: on Zrzur, by email or at an address of your own.",
    "file": "https://github.com/byteprinthq/alerts/releases/download/v1.0.0/alerts-1.0.0.byp",
    "id": "alerts",
@@ -17,7 +17,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "For bots, websites and programs: code from Git, settings, packages, start file, and why it stopped.",
    "file": "https://github.com/byteprinthq/apps/releases/download/v1.0.1/apps-1.0.1.byp",
    "id": "apps",
@@ -41,7 +41,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Map, mods, rates, players, wipes and clusters for ARK: Survival Evolved and Ascended servers.",
    "file": "https://github.com/byteprinthq/arktools/releases/download/v1.0.0/arktools-1.0.0.byp",
    "id": "arktools",
@@ -56,7 +56,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "When this happens, do that: rules for a server, put together by choosing.",
    "file": "https://github.com/byteprinthq/automation/releases/download/v1.0.0/automation-1.0.0.byp",
    "id": "automation",
@@ -71,7 +71,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks.",
    "file": "https://github.com/byteprinthq/backups-plus/releases/download/v1.0.1/backups-plus-1.0.1.byp",
    "id": "backups-plus",
@@ -86,7 +86,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand.",
    "file": "https://github.com/byteprinthq/cfxtools/releases/download/v1.0.1/cfxtools-1.0.1.byp",
    "id": "cfxtools",
@@ -101,7 +101,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "A console you like to use: own buttons for commands, suggestions while you type, search, colours, and a small console on every page.",
    "file": "https://github.com/byteprinthq/commands/releases/download/v1.0.0/commands-1.0.0.byp",
    "id": "commands",
@@ -116,7 +116,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "The settings files of a game server as clear forms, for Minecraft, Rust, ARK, Palworld and more.",
    "file": "https://github.com/byteprinthq/config/releases/download/v1.0.1/config-1.0.1.byp",
    "id": "config",
@@ -131,7 +131,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Work with the databases of a server in the panel: look into tables, change rows, run SQL, import, export and copy.",
    "file": "https://github.com/byteprinthq/databases-plus/releases/download/v1.0.0/databases-plus-1.0.0.byp",
    "id": "databases-plus",
@@ -153,7 +153,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Use the same server for another game, and come back to the one before.",
    "file": "https://github.com/byteprinthq/eggs/releases/download/v1.0.2/eggs-1.0.2.byp",
    "id": "eggs",
@@ -168,7 +168,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Search all files of a server, see what takes the space, fetch files from an address and get earlier versions back.",
    "file": "https://github.com/byteprinthq/files/releases/download/v1.0.0/files-1.0.0.byp",
    "id": "files",
@@ -190,7 +190,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press.",
    "file": "https://github.com/byteprinthq/helper/releases/download/v1.0.0/helper-1.0.0.byp",
    "id": "helper",
@@ -212,7 +212,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end.",
    "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.1/importer-1.0.1.byp",
    "id": "importer",
@@ -234,7 +234,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "The whole panel in seven languages, right to left for Arabic, and every text yours to change.",
    "file": "https://github.com/byteprinthq/languages/releases/download/v1.0.0/languages-1.0.0.byp",
    "id": "languages",
@@ -249,7 +249,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Well-known games, ready made: add one with a press instead of hunting for egg files.",
    "file": "https://github.com/byteprinthq/library/releases/download/v1.0.1/library-1.0.1.byp",
    "id": "library",
@@ -264,7 +264,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Find out why a server does not run: every log in one place, known problems in plain words, and links for helpers without private things.",
    "file": "https://github.com/byteprinthq/logs/releases/download/v1.0.1/logs-1.0.1.byp",
    "id": "logs",
@@ -286,7 +286,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs for a server.",
    "file": "https://github.com/byteprinthq/market/releases/download/v1.0.3/market-1.0.3.byp",
    "id": "market",
@@ -309,7 +309,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "What people read in their Minecraft server list while your server is off, starts, is stopped for work, installs or is suspended. Joining can wake it.",
    "file": "https://github.com/byteprinthq/motd/releases/download/v1.0.2/motd-1.0.2.byp",
    "id": "motd",
@@ -330,22 +330,22 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Connect your Minecraft servers behind one Velocity or BungeeCord proxy without editing a file by hand. If you remove it while it is switched on, nothing of it stays.",
-   "file": "https://github.com/byteprinthq/network/releases/download/v1.1.0/network-1.1.0.byp",
+   "file": "https://github.com/byteprinthq/network/releases/download/v1.1.1/network-1.1.1.byp",
    "id": "network",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Network",
-   "notes": "- A new forwarding secret with one press, written to the proxy and every server behind it\n- A note when the proxy is Waterfall, which gets no more updates\n- Start all and Stop all: the whole network with one press, the proxy last when starting and first when stopping\n- Legacy (BungeeCord) forwarding works on Paper 26, which keeps the switch in config/paper-global.yml. Before, players were turned away and the page said the server was not linked\n- The drawing no longer says Online while the head of the page says Starting",
+   "notes": "- In the newest versions of Chrome the page no longer breaks when one error message follows another",
    "panel": "^2.0",
-   "sha256": "1b818ca9fa93a88b0eb1f36cc94fda6dcf69ce0fe3b549e7ceee44c730cb48f2",
-   "version": "1.1.0",
+   "sha256": "3c4fe38371cdecf3d7a10f509c33b3a59db89a1a08335d39d7d8557dc83e13e9",
+   "version": "1.1.1",
    "icon": "https://raw.githubusercontent.com/byteprinthq/network/main/art/icon.png",
    "source": "https://github.com/byteprinthq/network"
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Tell people about news, planned work and trouble where they look anyway, and show guests on a status page whether a node answers.",
    "file": "https://github.com/byteprinthq/news/releases/download/v1.0.0/news-1.0.0.byp",
    "id": "news",
@@ -367,7 +367,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "A small program beside Wings that searches, fetches and backs up files for other extensions.",
    "file": "https://github.com/byteprinthq/node/releases/download/v1.3.1/node-1.3.1.byp",
    "id": "node",
@@ -382,7 +382,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it.",
    "file": "https://github.com/byteprinthq/pages/releases/download/v1.0.0/pages-1.0.0.byp",
    "id": "pages",
@@ -404,7 +404,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before.",
    "file": "https://github.com/byteprinthq/plans/releases/download/v1.0.0/plans-1.0.0.byp",
    "id": "plans",
@@ -425,7 +425,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "See and look after the people on a game server: who is on, kick and ban, notes and history. Minecraft and 19 more.",
    "file": "https://github.com/byteprinthq/players/releases/download/v1.1.1/players-1.1.1.byp",
    "id": "players",
@@ -440,7 +440,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "A map, shop or website of a server gets its own https address. People point their domain to the node, the certificate comes by itself.",
    "file": "https://github.com/byteprinthq/proxy/releases/download/v1.0.0/proxy-1.0.0.byp",
    "id": "proxy",
@@ -462,7 +462,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Every server is a world of its own. A game look for the whole panel, with every colour in your hands.",
    "file": "https://github.com/byteprinthq/roost/releases/download/v2.3.5/roost-2.3.5.byp",
    "id": "roost",
@@ -477,7 +477,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Wipes by plan and at once, plugins, settings, people and quick actions for Rust servers.",
    "file": "https://github.com/byteprinthq/rusttools/releases/download/v1.0.0/rusttools-1.0.0.byp",
    "id": "rusttools",
@@ -492,7 +492,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API.",
    "file": "https://github.com/byteprinthq/satisfactorytools/releases/download/v1.0.0/satisfactorytools-1.0.0.byp",
    "id": "satisfactorytools",
@@ -507,7 +507,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "See, copy, switch, download, upload and wipe the saves and worlds of game servers, by hand or by plan, with a way back.",
    "file": "https://github.com/byteprinthq/saves/releases/download/v1.0.1/saves-1.0.1.byp",
    "id": "saves",
@@ -522,7 +522,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Finds harmful files on game servers early, says how sure it is and what to do.",
    "file": "https://github.com/byteprinthq/scanner/releases/download/v1.0.1/scanner-1.0.1.byp",
    "id": "scanner",
@@ -537,7 +537,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Dress your panel for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off.",
    "file": "https://github.com/byteprinthq/seasons/releases/download/v1.0.0/seasons-1.0.0.byp",
    "id": "seasons",
@@ -559,7 +559,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "People sign in to the panel with an account they already have: Zrzur, Google, GitHub or your own OpenID Connect or OAuth 2 provider.",
    "file": "https://github.com/byteprinthq/signin/releases/download/v1.0.0/signin-1.0.0.byp",
    "id": "signin",
@@ -581,7 +581,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "People make their own account: openly, with an invite, from certain e-mail domains, or after an administrator has agreed.",
    "file": "https://github.com/byteprinthq/signup/releases/download/v1.0.0/signup-1.0.0.byp",
    "id": "signup",
@@ -602,7 +602,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "People make smaller servers out of one server and share its memory, processor and disk among them, never more than it was given.",
    "file": "https://github.com/byteprinthq/splitter/releases/download/v1.0.1/splitter-1.0.1.byp",
    "id": "splitter",
@@ -623,7 +623,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Your helpers get exactly the rights they need, and not one more. Everything they do is written down.",
    "file": "https://github.com/byteprinthq/staff/releases/download/v1.0.0/staff-1.0.0.byp",
    "id": "staff",
@@ -645,7 +645,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves.",
    "file": "https://github.com/byteprinthq/subdomains/releases/download/v1.0.1/subdomains-1.0.1.byp",
    "id": "subdomains",
@@ -666,7 +666,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "People ask for help inside the panel, and your team answers there, without a second program.",
    "file": "https://github.com/byteprinthq/support/releases/download/v1.1.0/support-1.1.0.byp",
    "id": "support",
@@ -687,7 +687,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Deleted files wait in a trash and can be brought back.",
    "file": "https://github.com/byteprinthq/trash/releases/download/v1.0.1/trash-1.0.1.byp",
    "id": "trash",
@@ -702,7 +702,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Change the software and the version of a Minecraft server in a few clicks, and go back if it goes wrong.",
    "file": "https://github.com/byteprinthq/versions/releases/download/v1.0.3/versions-1.0.3.byp",
    "id": "versions",
@@ -717,7 +717,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "See, switch, make, copy, download, upload and clean up the worlds of a Minecraft server, with a way back.",
    "file": "https://github.com/byteprinthq/worlds/releases/download/v1.0.1/worlds-1.0.1.byp",
    "id": "worlds",
@@ -732,7 +732,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Workshop mods in step, sandbox rules as a form, people, world resets with a way back and restarts for Project Zomboid servers.",
    "file": "https://github.com/byteprinthq/zomboidtools/releases/download/v1.0.1/zomboidtools-1.0.1.byp",
    "id": "zomboidtools",
@@ -747,7 +747,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "description": "Look after your game servers from your Zrzur chat server: commands, buttons, live cards and messages when something goes wrong.",
    "file": "https://github.com/byteprinthq/zrzurbot/releases/download/v1.1.0/zrzurbot-1.1.0.byp",
    "id": "zrzurbot",
