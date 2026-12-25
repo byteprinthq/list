@@ -259,6 +259,28 @@
   {
    "author": "Zrzur",
    "date": "2026-12-25",
+   "description": "Signed messages to an address of your own for everything that happens on the panel, and an honest address that says whether everything is well.",
+   "file": "https://github.com/byteprinthq/hooks/releases/download/v1.0.0/hooks-1.0.0.byp",
+   "id": "hooks",
+   "keywords": [
+    "webhooks",
+    "signed messages",
+    "events",
+    "health check",
+    "uptime"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Hooks",
+   "notes": "- Signed messages to addresses of your own, for the whole panel or for one server.\n- 161 events with a sentence and an example each, and a way for other extensions to offer theirs.\n- Delivery through the queue: tried again with growing pauses, one lane for each address, limits against floods, dead addresses are switched off and their owner is told.\n- History with the answer, sending again, and trial messages.\n- Two keys at once while you change them, and receivers in PHP, Node, Python and Go.\n- \"Is everything well\": an address for uptime programs with a key or one word for everybody, and one that only says that the panel answers.\n- Messages for a channel on Zrzur.\n- Seven languages.",
+   "panel": "^2.0",
+   "sha256": "bf9700bbd77743ebcf26621eb574c56685b90aa3a9dd3b9018846c1949d5b259",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/hooks/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/hooks"
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-25",
    "description": "Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end.",
    "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.2/importer-1.0.2.byp",
    "id": "importer",
