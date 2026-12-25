@@ -126,7 +126,7 @@
    "panel": "^2.0",
    "sha256": "71d7bf7a5bfe302baf193c192f86b0e6899787171c780b3e8526029ee2a1e1f4",
    "version": "1.0.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/config/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/config/main/art/icon.webp",
    "source": "https://github.com/byteprinthq/config"
   },
   {
@@ -340,7 +340,7 @@
    "panel": "^2.0",
    "sha256": "af03fa9c7fdfeeda5a0d8f4f1f86f318757d6503b1cc92236ca5cc51e56b2495",
    "version": "1.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/motd/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/motd/main/art/icon.webp",
    "source": "https://github.com/byteprinthq/motd"
   },
   {
@@ -764,14 +764,14 @@
    "author": "Zrzur",
    "date": "2026-12-25",
    "description": "Look after your game servers from your Zrzur chat server: commands, buttons, live cards and messages when something goes wrong.",
-   "file": "https://github.com/byteprinthq/zrzurbot/releases/download/v1.1.0/zrzurbot-1.1.0.byp",
+   "file": "https://github.com/byteprinthq/zrzurbot/releases/download/v1.2.0/zrzurbot-1.2.0.byp",
    "id": "zrzurbot",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Zrzur Bot",
-   "notes": "- Message rules for events of the panel, with ready sets, preview, test, quiet hours, bundling, webhooks of your Zrzur and owners' own rules.\n- A queue with retries and a log with \"Try again\".\n- Commands one by one: on or off, roles, channels. Name and colour of the bot's messages. How often a card changes its numbers.\n- Works with Plans.\n- Set up with the token alone: the bot listens over its own connection, finds its server and sends a test message.\n- Notifications for each person: private messages from the bot, e-mail, both or neither. Connect Zrzur by the bot's Start link.\n- Connecting by the Start link is finished in the panel, by the signed-in person, who sees which Zrzur account asks.\n- A test message after unblocking the bot.\n- A start menu in the private chat: servers, notices, tickets, notifications and account, by buttons alone.\n- Kinds only administrators can choose.\n- Other extensions reach people and channels through Zrzur Bot (CONTRACT.md).\n- \"Working on it\" leaves before anything is looked up (Zrzur waits three seconds), and each press is worked on beside the others.\n- The connection hands over without a gap, also when an extension is installed, updated or removed.\n- Says when the bot was deleted or its token replaced, and that a private bot cannot be found by its Start link.\n- Nothing is started by the minute while there is nothing to do.\n- Work in the background no longer lets the memory of the panel's queue grow from hour to hour.\n- The limits of a command count for every button and form behind it.\n- A message about a crash, a full disk or a failed backup is said later when Zrzur does not answer.\n- A deleted card no longer stops the messages of its channel.\n- A rule that was switched off tells nothing from the time it was off.\n- A connection that died without a word is noticed after about a minute.\n- Somebody who may no longer write in a channel says nothing there through a rule of their server either.",
+   "notes": "- A bot of its own for every server: its owner pastes a token, invites the bot and chooses commands, roles, channels and messages. One process carries them\n  all, and one with trouble does not stop the others. Administrators switch this on or off and set the highest number.\n- The page of a server says what it is for. Administrators can allow messages of the panel's bot right there. It is not in the menu when there is nothing to do.\n- New right for helpers: give this server a bot of its own. New key for Plans: a bot of its own.\n- `/help` says what this person may do here, and the next step for somebody who is not connected.\n- `/server` leads to everything: console, players, backups, schedules, rules and game in the same message, with a way back everywhere.\n- `/players` with the extension Players: kick, ban (asks first), whitelist, operator.\n- `/backup` lists backups, makes one and brings one back after a question, also those of Backups Plus.\n- `/schedule` switches schedules on and off.\n- `/console` shows more lines on request, and commands are sent through a form.\n- `/status` for administrators: nodes, running servers, memory, what is wrong.\n- `/tickets` with the extension Support: read and answer.\n- Rules of Alerts and Automation can be switched on and off from the chat.\n- All cards share one look.\n- The same button pressed twice within four seconds counts once.\n- Where the allowed actions were saved before, the new ones (bring back, players, rules) are off until ticked.\n- A lost connection is opened again by the same process.\n- The first answer leaves within a fraction of a second, also when the panel is under load, its database does not answer, or other work takes long.",
    "panel": "^2.0",
-   "sha256": "6235aa55addc7aa29908ce157cdc937e6c96428ce8b665406bd7642cb916385b",
-   "version": "1.1.0",
+   "sha256": "67ede93df45d060b31162b63065eb68835d4c62efd2385524cddf2558d30fee3",
+   "version": "1.2.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/zrzurbot/main/art/icon.png",
    "source": "https://github.com/byteprinthq/zrzurbot"
   }
