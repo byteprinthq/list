@@ -235,6 +235,21 @@
   {
    "author": "Zrzur",
    "date": "2026-12-25",
+   "description": "What servers and nodes used over hours, days and weeks, and what follows from it.",
+   "file": "https://github.com/byteprinthq/insights/releases/download/v1.0.0/insights-1.0.0.byp",
+   "id": "insights",
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Insights",
+   "notes": "- What a server used, for hours, days, weeks, months or a time of your own, beside the week before\n- What happened: starts, stops, crashes, changes of version, backups, installations, moves\n- Nodes over time, what is promised, when a node will be full, servers that are far too large or too small, the busiest, files as CSV\n- A small box on the first page of a server\n- A public class for other extensions\n- Works with Plans",
+   "panel": "^2.0",
+   "sha256": "91d93106dae5f3498a6479c95e41d8eba3c48f33ce358c4e548f9c3f76859a2a",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/insights/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/insights"
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-25",
    "description": "The whole panel in seven languages, right to left for Arabic, and every text yours to change.",
    "file": "https://github.com/byteprinthq/languages/releases/download/v1.0.0/languages-1.0.0.byp",
    "id": "languages",
