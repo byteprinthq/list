@@ -195,7 +195,7 @@
    "author": "Zrzur",
    "date": "2026-12-25",
    "description": "Search all files of a server, see what takes the space, fetch files from an address and get earlier versions back.",
-   "file": "https://github.com/byteprinthq/files/releases/download/v1.0.1/files-1.0.1.byp",
+   "file": "https://github.com/byteprinthq/files/releases/download/v1.0.2/files-1.0.2.byp",
    "id": "files",
    "keywords": [
     "files",
@@ -206,10 +206,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Files",
-   "notes": "- Every page of the panel starts faster: the addresses of Files are only read when somebody asks for them",
+   "notes": "- The README says which parts need the extension Node. The lines in it that delete the tables by hand also forget the second migration, so that a new install gets its column back\n- On a phone the tabs stay in one row and scroll sideways, instead of wrapping to two; the open one is brought into sight\n- Pages stand sooner: the words are part of the page and no longer asked for at the panel",
    "panel": "^2.0",
-   "sha256": "04cb0db828c61dc031d7e713b2a88efae6b814cc5b80458e887fc0ce1a83c981",
-   "version": "1.0.1",
+   "sha256": "e3c1f84891f0fa828d789a2ef3cd2d83cb0e66bc5cc6a2abc5e3f21821bc0797",
+   "version": "1.0.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/files/main/art/icon.png",
    "source": "https://github.com/byteprinthq/files"
   },
