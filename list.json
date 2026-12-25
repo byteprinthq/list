@@ -399,7 +399,7 @@
    "author": "Zrzur",
    "date": "2026-12-25",
    "description": "Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it.",
-   "file": "https://github.com/byteprinthq/pages/releases/download/v1.0.0/pages-1.0.0.byp",
+   "file": "https://github.com/byteprinthq/pages/releases/download/v1.0.1/pages-1.0.1.byp",
    "id": "pages",
    "keywords": [
     "imprint",
@@ -410,10 +410,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Pages",
-   "notes": "- First version: imprint, privacy, terms, rules, help and own pages with an editor and preview, texts in seven languages, drafts and versions,\n  pages at their own address, links in the foot line, menu and sign-in pages, agreement with a record and export.\n- Safe for two editors at once, and no deadlock on panels that require a second factor",
+   "notes": "- The pages inside the panel show their words in every language. In languages other than English they could stay empty",
    "panel": "^2.0",
-   "sha256": "e6f7e714329d82f1f212276dc8fe2fcdcf5aaec81f0c63c4608b8fae1487d12c",
-   "version": "1.0.0",
+   "sha256": "03b4a5d6d9f5bc95f1ef400f907994aab204e3df97fbc7f201620e48c773dbe8",
+   "version": "1.0.1",
    "icon": "https://raw.githubusercontent.com/byteprinthq/pages/main/art/icon.png",
    "source": "https://github.com/byteprinthq/pages"
   },
