@@ -324,7 +324,7 @@
    "author": "Zrzur",
    "date": "2026-12-25",
    "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs for a server.",
-   "file": "https://github.com/byteprinthq/market/releases/download/v1.0.4/market-1.0.4.byp",
+   "file": "https://github.com/byteprinthq/market/releases/download/v1.0.5/market-1.0.5.byp",
    "id": "market",
    "keywords": [
     "minecraft",
@@ -336,10 +336,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Market",
-   "notes": "- Every page of the panel starts faster: the addresses of Market are only read when somebody asks for them\n- The settings stand in the language of the reader on the page Byteprint, in all seven languages",
+   "notes": "- The page stands at once: what the server is, the filters and the first list come in one answer instead of four that waited for each other\n- What a source said before is shown right away and renewed behind it; a source that takes long no longer holds up the page\n- All pictures of a list are asked for in one go, made small once, and from then on given out by the web server without starting the panel\n- The words of the page are part of it and no longer asked for\n- The page is fetched while the pointer rests on its place in the menu, and whoever comes back sees the last list at once\n- The page of a project begins with what the list already said, and the rest is on its way as soon as the pointer rests on its name; while a slow source is still sending the description, the page says so\n- When the panel is away for a moment, the page asks again by itself instead of giving up with an English message",
    "panel": "^2.0",
-   "sha256": "f799f5974f56732797c6d5b8c150b5e95af43ef3e9ba1e523c1f6f1bbb9e6a2a",
-   "version": "1.0.4",
+   "sha256": "40bc92a5d8ce0c4de82e4a89ecf23307a16176e153ab81c90886e281bb4e86c6",
+   "version": "1.0.5",
    "icon": "https://raw.githubusercontent.com/byteprinthq/market/main/art/icon.png",
    "source": "https://github.com/byteprinthq/market"
   },
