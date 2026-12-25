@@ -87,6 +87,31 @@
   {
    "author": "Zrzur",
    "date": "2026-12-25",
+   "description": "Build and host bots for Zrzur: from the token to online in a few steps, ready modules with forms, and every error in plain words.",
+   "file": "https://github.com/byteprinthq/botstudio/releases/download/v1.0.0/botstudio-1.0.0.byp",
+   "id": "botstudio",
+   "keywords": [
+    "zrzur",
+    "bot",
+    "bots",
+    "hosting",
+    "commands",
+    "moderation",
+    "welcome",
+    "tickets"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Bot Studio",
+   "notes": "- First version: one card from the token to online, eleven modules with forms, commands without code, a builder for messages with a preview, a place to try the bot, its data, and what is wrong in plain words\n- Two eggs, JavaScript and Python, that also work without Byteprint; the owner of the panel puts them in with one press\n- The invite link asks only for the rights the bot needs\n- The token never reaches the browser or the log of this extension, and is found when it stands in a file\n- Works with Plans, Shop, Templates, Apps and Alerts where they are installed",
+   "panel": "^2.0",
+   "sha256": "8826cf2a5dac20ea3477c84faca611beaa4f63a3032e5061888fdb7c13872f6d",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/botstudio/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/botstudio"
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-25",
    "description": "Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand.",
    "file": "https://github.com/byteprinthq/cfxtools/releases/download/v1.0.2/cfxtools-1.0.2.byp",
    "id": "cfxtools",
