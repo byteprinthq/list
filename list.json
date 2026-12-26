@@ -394,8 +394,8 @@
   {
    "author": "Zrzur",
    "date": "2026-12-26",
-   "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs for a server.",
-   "file": "https://github.com/byteprinthq/market/releases/download/v1.1.2/market-1.1.2.byp",
+   "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs, let Bedrock players in, and look after the add-ons of a Bedrock server.",
+   "file": "https://github.com/byteprinthq/market/releases/download/v1.2.0/market-1.2.0.byp",
    "id": "market",
    "keywords": [
     "minecraft",
@@ -403,14 +403,16 @@
     "mods",
     "modpacks",
     "modrinth",
-    "hangar"
+    "hangar",
+    "bedrock",
+    "crossplay"
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Market",
-   "notes": "- A change that brings the panel's worker down is not begun again and again: it stops, says so, and waits for you\n- A file list in a pack that no real pack needs is refused before it can use up the memory of the panel\n- A pack that takes long to download gets its own time for reading, so it no longer fails for being slow\n- Taking a pack back while its server runs no longer gives up after a few seconds when the first start had failed\n- Two entries of a CurseForge pack with the same file name count as one",
+   "notes": "- Crossplay: people with the Bedrock Edition join a Java server. Geyser and Floodgate are set up in one press on Paper, Purpur, Folia, Spigot, Velocity, Waterfall, BungeeCord, Fabric and NeoForge, with checksums, on a port of the server\n- The page shows the address to give to players and asks the port whether it answers. Update, move to another port, and take it off again with everything it brought\n- A Geyser somebody has put there by hand is taken over with its settings\n- Add-ons for Bedrock Dedicated Server: upload behaviour and resource packs, see what is in them first, switch them on and off for each world, order them, remove them\n- Texture packs can be made required and Beta APIs switched on for a world\n- With Plans: crossplay and add-ons for Bedrock are kinds of their own. Somebody who has saved a list of kinds before ticks them once\n- A server that is still loading is told to stop again until it hears\n- Crossplay taken off leaves settings of Geyser you have changed yourself since then. Taking that back also works when somebody else has the port by now: everything else returns, and the page asks for another port",
    "panel": "^2.0",
-   "sha256": "2379637549c13dc202fb8acecdc3b65a7f8089803c87195a7a7cc74c4cb96f08",
-   "version": "1.1.2",
+   "sha256": "fa816bd30271b3efbcd48d86273f8bfc0e587c24d12538b49ea1abef028322e3",
+   "version": "1.2.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/market/main/art/icon.png",
    "source": "https://github.com/byteprinthq/market"
   },
