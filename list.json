@@ -19,7 +19,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "For bots, websites and programs: code from Git, settings, packages, start file, and why it stopped.",
-   "file": "https://github.com/byteprinthq/apps/releases/download/v1.0.2/apps-1.0.2.byp",
+   "file": "https://github.com/byteprinthq/apps/releases/download/v1.0.3/apps-1.0.3.byp",
    "id": "apps",
    "keywords": [
     "node",
@@ -32,10 +32,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Apps",
-   "notes": "- The folders of Terraria, Palworld and Templates never go into a package\n- Every page of the panel starts faster: the addresses of Apps are only read when somebody asks for them\n- The README says which tables stay when it is removed, and how to delete them",
+   "notes": "- Nothing from a repository goes into the folder .factorio of the extension Factorio\n- Nor into the folder .files-uploads, where Files keeps uploads that are not finished; it stays out of packages too\n- The words of its pages come with them instead of from the panel, so a page no longer waits for the panel a second time\n- With no app set up, Apps no longer does anything in the background at night\n- The look after the apps happens in the queue: a node or a repository that does not answer no longer holds up the schedules of the panel\n- The dialogs no longer make the whole panel slow to update",
    "panel": "^2.0",
-   "sha256": "a695b2d783eac351fe091384b202ef5b90ba56827c6cf4a928bafdc67f9adf9c",
-   "version": "1.0.2",
+   "sha256": "b0d3d6da55b64f4cdf3df7113ed02aa8fd923f108da26dd84e8ef21cddb8e158",
+   "version": "1.0.3",
    "icon": "https://raw.githubusercontent.com/byteprinthq/apps/main/art/icon.png",
    "source": "https://github.com/byteprinthq/apps"
   },
