@@ -214,7 +214,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "Folders beside the list, tabs, archives, tables, NBT and databases in the browser, large uploads that go on after a break, search and earlier versions.",
-   "file": "https://github.com/byteprinthq/files/releases/download/v2.0.0/files-2.0.0.byp",
+   "file": "https://github.com/byteprinthq/files/releases/download/v2.0.1/files-2.0.1.byp",
    "id": "files",
    "keywords": [
     "files",
@@ -230,10 +230,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Files",
-   "notes": "Working with the files of a server as on your own computer.\n\n- All folders beside the list and the editor. A folder is only loaded when it is opened\n- Tabs for open files. They and texts that are not saved yet survive a reload, and closing one with changes asks first\n- Two files side by side, and a field (Ctrl+P) that goes to a file by its name or does an action\n- Archives (zip, jar, tar, tar.gz, gz) opened in the browser: look inside, download a single file, or put it into a folder of the server\n- CSV as a table that can be edited, NBT files with values to change, SQLite databases to read, pictures, sound, video and PDF\n- The end of a large log without loading all of it into the browser\n- Large uploads in pieces: they go on after a break of the line, a reload or another day\n- Links to one file for people without an account, with an end and a number of downloads. Switched off until the owner of the panel wants them\n- New right `ext.files.share`\n- With the extension Node 1.4.0: uploaded pieces are put together on the machine, the end of a log can be followed and read further up, and archives and databases are read in parts\n- With Plans: five new parts. An egg whose parts were chosen by hand before keeps exactly those, so the new ones have to be switched on there\n- Folders with many files get 45 seconds from us instead of the 15 of the panel, and say when that was not enough\n- The first hits of a search are shown at once, also when the next folder takes long\n- In a folder with ten thousand files our own questions take one or two seconds instead of twenty: fetching a file into it, the search without Node, moving versions along\n- The hourly work starts no program of its own any more. It runs only when there is something to tidy, at a minute of its own",
+   "notes": "- In Arabic the two lines of a file in the list of the largest files begin on the same side\n- On a phone the folder of a search result stands on a line of its own and is no longer cut off",
    "panel": "^2.0",
-   "sha256": "272e889092c6e19ae04504abd2bd691869929837939bebfab38e50e53611c28d",
-   "version": "2.0.0",
+   "sha256": "4e3aa9c85dba5f55486be7556eeece1dbd95758c3dc9b7a173cb0dd3d14ec848",
+   "version": "2.0.1",
    "icon": "https://raw.githubusercontent.com/byteprinthq/files/main/art/icon.png",
    "source": "https://github.com/byteprinthq/files"
   },
