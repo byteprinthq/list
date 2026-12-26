@@ -812,7 +812,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "People ask for help inside the panel, and your team answers there, without a second program.",
-   "file": "https://github.com/byteprinthq/support/releases/download/v1.1.1/support-1.1.1.byp",
+   "file": "https://github.com/byteprinthq/support/releases/download/v1.1.2/support-1.1.2.byp",
    "id": "support",
    "keywords": [
     "support",
@@ -822,10 +822,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Support",
-   "notes": "- Clicks in other extensions no longer use up the number of requests allowed here\n- Each tab of the settings, and each folder and file of a server you look into, has its own address: the browser's back button goes one step back instead of leaving the page.\n- Every page of the panel starts faster: the addresses of Support are only read when somebody asks for them\n- Tidying up only starts a program when there is something to tidy",
+   "notes": "- The panel reacts quicker: the look of the dialogs no longer makes the browser go over the whole page again after every small change on it\n- Quieter in the background: nothing runs on the schedule while there is no request, and the tidying no longer starts two more programs. Much work at once is done a piece at a time\n- Files left by an upload that broke off are looked for once an hour instead of every five minutes",
    "panel": "^2.0",
-   "sha256": "2fc211784d550644f86efb976cbec2afd155109cba7c04f7ff3df0204334432a",
-   "version": "1.1.1",
+   "sha256": "1b89c434b463514f7b1cb1fc6a834c684d252e49f04834a8f7a07eb2b0cf1051",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/support/main/art/icon.png",
    "source": "https://github.com/byteprinthq/support"
   },
