@@ -541,7 +541,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before.",
-   "file": "https://github.com/byteprinthq/plans/releases/download/v2.0.1/plans-2.0.1.byp",
+   "file": "https://github.com/byteprinthq/plans/releases/download/v2.0.2/plans-2.0.2.byp",
    "id": "plans",
    "keywords": [
     "plans",
@@ -551,10 +551,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Plans",
-   "notes": "- Every page of the panel starts faster: the addresses of Plans are only read when somebody asks for them\n- The README says that an administrator still finds Players for a game described there, also while it is closed\n- The release page has a picture: the table of games and extensions",
+   "notes": "- Factorio stands on the first tab of the page of a game, like the other tools of a game\n- The words of its pages come with them instead of from the panel, so a page no longer waits for the panel a second time",
    "panel": "^2.0",
-   "sha256": "8c980d02bc1b11eb281ef5f6943edad5796ec45eb0b7db036b406db4ed62f846",
-   "version": "2.0.1",
+   "sha256": "0c5090972aaa0be6815af6801ee3656a4b80ab493961608604a103af7d9f4ad0",
+   "version": "2.0.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/plans/main/art/icon.png",
    "source": "https://github.com/byteprinthq/plans"
   },
