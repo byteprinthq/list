@@ -306,7 +306,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end.",
-   "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.2/importer-1.0.2.byp",
+   "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.3/importer-1.0.3.byp",
    "id": "importer",
    "keywords": [
     "import",
@@ -317,10 +317,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Importer",
-   "notes": "- The browser's back button goes one step back in the import, and from an import back to the way in, instead of leaving the page.\n- What you entered for an import is no longer lost without a question when you go somewhere else.\n- The folders of Terraria, Palworld and Templates are left alone too.\n- Every page of the panel starts faster: the addresses of Importer are only read when somebody asks for them",
+   "notes": "- The folder .factorio belongs to the extension Factorio and is left alone\n- The folder .files-uploads, where Files keeps uploads that are not finished, is left alone too\n- With no import going on and nothing to tidy away, Importer no longer does anything every minute and hour in the background\n- The look after running imports happens in the queue: a node that does not answer no longer holds up the schedules of the panel\n- The words of its pages come with them instead of from the panel, so a page no longer waits for the panel a second time\n- The dialogs no longer make the whole panel slow to update",
    "panel": "^2.0",
-   "sha256": "c6dae5be9a75c41409b6de2b479e9b611c32aca154a2044db62fca91dd7f6c24",
-   "version": "1.0.2",
+   "sha256": "3db728e37fc4ab1b9936f1e0dab1027474445aa4cf22e78d688e425314aa954c",
+   "version": "1.0.3",
    "icon": "https://raw.githubusercontent.com/byteprinthq/importer/main/art/icon.png",
    "source": "https://github.com/byteprinthq/importer"
   },
