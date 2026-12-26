@@ -491,7 +491,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it.",
-   "file": "https://github.com/byteprinthq/pages/releases/download/v1.1.0/pages-1.1.0.byp",
+   "file": "https://github.com/byteprinthq/pages/releases/download/v1.1.1/pages-1.1.1.byp",
    "id": "pages",
    "keywords": [
     "imprint",
@@ -502,10 +502,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Pages",
-   "notes": "- Short links: /go/name leads to an https address you choose, can be switched off, and counts presses without keeping who pressed\n- Pages stand sooner: the words are part of the page and no longer asked for at the panel",
+   "notes": "- Smaller pages: the extension no longer brings its own copy of the request library",
    "panel": "^2.0",
-   "sha256": "ee412e5c4fb8a98458497d0b29a98aa2805ad40dfb2eec7a6400aa3189c6a07c",
-   "version": "1.1.0",
+   "sha256": "cb0348b23e0eb14b46f50e9e43526872916e4a4015ac4b7a1a21a39f19e47640",
+   "version": "1.1.1",
    "icon": "https://raw.githubusercontent.com/byteprinthq/pages/main/art/icon.png",
    "source": "https://github.com/byteprinthq/pages"
   },
