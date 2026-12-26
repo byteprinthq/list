@@ -395,7 +395,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs for a server.",
-   "file": "https://github.com/byteprinthq/market/releases/download/v1.1.1/market-1.1.1.byp",
+   "file": "https://github.com/byteprinthq/market/releases/download/v1.1.2/market-1.1.2.byp",
    "id": "market",
    "keywords": [
     "minecraft",
@@ -407,10 +407,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Market",
-   "notes": "- A modpack that also lists pictures or shaders only players need is read again. Reading such a pack never ended and stopped the queue of the panel over and over\n- A pack that gives up while it starts, but never ends by itself, is called that after a minute. Market used to wait 25 minutes and then said it was installed",
+   "notes": "- A change that brings the panel's worker down is not begun again and again: it stops, says so, and waits for you\n- A file list in a pack that no real pack needs is refused before it can use up the memory of the panel\n- A pack that takes long to download gets its own time for reading, so it no longer fails for being slow\n- Taking a pack back while its server runs no longer gives up after a few seconds when the first start had failed\n- Two entries of a CurseForge pack with the same file name count as one",
    "panel": "^2.0",
-   "sha256": "125dcc2b9dd327518951c80d0808383d6ca07f70096e786ff8e331310a135aae",
-   "version": "1.1.1",
+   "sha256": "2379637549c13dc202fb8acecdc3b65a7f8089803c87195a7a7cc74c4cb96f08",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/market/main/art/icon.png",
    "source": "https://github.com/byteprinthq/market"
   },
