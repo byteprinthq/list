@@ -727,7 +727,7 @@
    "author": "Zrzur",
    "date": "2026-12-26",
    "description": "People make their own account: openly, with an invite, from certain e-mail domains, or after an administrator has agreed.",
-   "file": "https://github.com/byteprinthq/signup/releases/download/v1.1.1/signup-1.1.1.byp",
+   "file": "https://github.com/byteprinthq/signup/releases/download/v1.1.2/signup-1.1.2.byp",
    "id": "signup",
    "keywords": [
     "register",
@@ -737,10 +737,10 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Sign-up",
-   "notes": "- Pages stand sooner: the words are part of the page and no longer asked for at the panel",
+   "notes": "- The panel reacts quicker: the look of the dialogs no longer makes the browser go over the whole page again after every small change on it\n- Quieter in the background: nothing runs on the schedule while nobody waits for an account, and the tidying no longer starts a second program",
    "panel": "^2.0",
-   "sha256": "2abfe51c5c0287b0ef3a5afd31e5abea5226e4b669e957f14ecb015d95bf8a72",
-   "version": "1.1.1",
+   "sha256": "e27978fbb9ea89f61bf35388560f57fc3ff0e784a11552d1acf819842342e90a",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/signup/main/art/icon.png",
    "source": "https://github.com/byteprinthq/signup"
   },
